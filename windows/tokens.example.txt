@@ -1,0 +1,2 @@
+APP=paste-the-ad-agent-api-client-app-token-here
+USER=paste-the-adagent-user-api-token-here
