@@ -1,0 +1,13 @@
+# Secrets - never commit these
+tokens.txt
+*-Tokens.txt
+svc-cred.xml
+*.xml
+.env
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
